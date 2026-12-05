@@ -8,8 +8,8 @@ is exhaustive.
 
 Requirements:
 
-- .NET 11 Preview 7 or later
-- C# language version set to `preview`
+- .NET 11 SDK or later
+- C# language version set to `15.0`
 
 Run:
 

@@ -13,7 +13,7 @@ public sealed class SafeOrder
     {
         ArgumentNullException.ThrowIfNull(lines);
         Id = id;
-        // 先複製，再以唯讀包裝避免呼叫方轉回陣列後修改。
+        // 先複製，再以唯讀包裝避免呼叫端轉回陣列後修改。
         Lines = Array.AsReadOnly(lines.ToArray());
     }
 }
