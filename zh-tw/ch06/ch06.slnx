@@ -1,5 +1,7 @@
 <Solution>
   <Project Path="DemoAbstractRecordExhaustiveness/DemoAbstractRecordExhaustiveness.csproj" />
   <Project Path="DemoOrderUnion/DemoOrderUnion.csproj" />
+  <Project Path="DemoGenericUnionTrap/DemoGenericUnionTrap.csproj" />
+  <Project Path="DemoUnionJson/DemoUnionJson.csproj" />
   <Project Path="DemoOrderStateHierarchy/DemoOrderStateHierarchy.csproj" />
 </Solution>

@@ -8,3 +8,8 @@ var categoryNames = new Dictionary<string, string>
 }.ToFrozenDictionary(StringComparer.OrdinalIgnoreCase);
 
 Console.WriteLine(categoryNames["book"]); // Output: Books
+
+var supportedCurrencies = new[] { "TWD", "USD", "JPY" }
+    .ToFrozenSet(StringComparer.OrdinalIgnoreCase);
+
+Console.WriteLine(supportedCurrencies.Contains("usd")); // Output: True

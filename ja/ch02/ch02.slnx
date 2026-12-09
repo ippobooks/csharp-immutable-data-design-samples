@@ -3,6 +3,7 @@
   <Project Path="DemoNonPositionalRecord/DemoNonPositionalRecord.csproj" Type="Classic C#" />
   <Project Path="DemoValueEquality/DemoValueEquality.csproj" Type="Classic C#" />
   <Project Path="DemoWithExpression/DemoWithExpression.csproj" Type="Classic C#" />
+  <Project Path="DemoCachedComputedProperty/DemoCachedComputedProperty.csproj" Type="Classic C#" />
   <Project Path="DemoInitRequired/DemoInitRequired.csproj" Type="Classic C#" />
   <Project Path="DemoShallowImmutability/DemoShallowImmutability.csproj" Type="Classic C#" />
   <Project Path="DemoReadOnlyListView/DemoReadOnlyListView.csproj" Type="Classic C#" />
